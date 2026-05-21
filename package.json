@@ -1,0 +1,60 @@
+{
+  "name": "@rickythegreat1/cloudways-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for managing Cloudways infrastructure (servers, apps, SSL, git, SSH, logs).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "cloudways-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --transport http",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cloudways",
+    "ai",
+    "claude",
+    "devops",
+    "hosting"
+  ],
+  "author": "Rickythegreat1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rickythegreat1/cloudways-mcp.git"
+  },
+  "homepage": "https://github.com/Rickythegreat1/cloudways-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Rickythegreat1/cloudways-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "express": "^4.21.2",
+    "node-ssh": "^13.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

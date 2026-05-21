@@ -1,0 +1,43 @@
+import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import type { CloudwaysClient } from "../api/client.js";
+import { registerServerTools } from "./servers.js";
+import { registerAppTools } from "./apps.js";
+import { registerGitTools } from "./git.js";
+import { registerSslTools } from "./ssl.js";
+import { registerDomainTools } from "./domains.js";
+import { registerServiceTools } from "./services.js";
+import { registerCronTools } from "./cron.js";
+import { registerSshTools } from "./ssh.js";
+import { registerLogTools } from "./logs.js";
+import { registerMonitoringTools } from "./monitoring.js";
+import { registerBackupTools } from "./backups.js";
+import { registerReferenceTools } from "./reference.js";
+import { registerDatabaseTools } from "./database.js";
+import { registerSecurityTools } from "./security.js";
+import { registerProjectTools } from "./projects.js";
+import { registerTeamTools } from "./team.js";
+import { registerBillingTools } from "./billing.js";
+import { registerStagingTools } from "./staging.js";
+import { registerWpCliTools } from "./wpcli.js";
+
+export function registerAllTools(server: McpServer, client: CloudwaysClient): void {
+  registerReferenceTools(server, client);
+  registerServerTools(server, client);
+  registerAppTools(server, client);
+  registerGitTools(server, client);
+  registerSslTools(server, client);
+  registerDomainTools(server, client);
+  registerServiceTools(server, client);
+  registerCronTools(server, client);
+  registerSshTools(server, client);
+  registerLogTools(server, client);
+  registerMonitoringTools(server, client);
+  registerBackupTools(server, client);
+  registerDatabaseTools(server, client);
+  registerSecurityTools(server, client);
+  registerProjectTools(server, client);
+  registerTeamTools(server, client);
+  registerBillingTools(server, client);
+  registerStagingTools(server, client);
+  registerWpCliTools(server, client);
+}
